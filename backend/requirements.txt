@@ -1,9 +1,0 @@
-fastapi
-uvicorn[standard]
-python-multipart
-pydantic-settings
-numpy
-pandas
-scikit-learn
-joblib
-tensorflow
