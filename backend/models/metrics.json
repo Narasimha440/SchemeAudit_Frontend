@@ -1,0 +1,26 @@
+{
+  "autoencoder_threshold": 0.11051017045974731,
+  "pseudo_positives": 58,
+  "models": {
+    "isolation_forest": {
+      "flagged": 49,
+      "f1": 0.542,
+      "roc_auc": 0.926
+    },
+    "lof": {
+      "flagged": 40,
+      "f1": 0.49,
+      "roc_auc": 0.827
+    },
+    "one_class_svm": {
+      "flagged": 70,
+      "f1": 0.766,
+      "roc_auc": 0.98
+    },
+    "autoencoder": {
+      "flagged": 73,
+      "f1": 0.519,
+      "roc_auc": 0.869
+    }
+  }
+}
